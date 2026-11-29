@@ -1,4 +1,4 @@
-window.LIVE_UPDATED = "2026-11-29 14:12";
+window.LIVE_UPDATED = "2026-11-29 23:55";
 window.LIVE = [
   {
     "date": "2026.12.02",
@@ -27,13 +27,13 @@ window.LIVE = [
   {
     "date": "2026.12.08",
     "dow": "TUE",
-    "title": "3MANライブ",
+    "title": "MMIX！Vol.3",
     "place": ""
   },
   {
     "date": "2026.12.10",
     "dow": "THU",
-    "title": "[ ]ライブ予定",
+    "title": "[ ] ぜろえん！vol.24",
     "place": ""
   },
   {
