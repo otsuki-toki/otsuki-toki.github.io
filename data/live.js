@@ -1,4 +1,4 @@
-window.LIVE_UPDATED = "2026-11-30 14:49";
+window.LIVE_UPDATED = "2026-12-01 03:08";
 window.LIVE = [
   {
     "date": "2026.12.02",
