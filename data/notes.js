@@ -1,5 +1,11 @@
-window.NOTES_UPDATED = "2026-11-30 18:08";
+window.NOTES_UPDATED = "2026-12-01 13:53";
 window.NOTES = [
+ {
+  "date": "2026.12.01",
+  "title": "残り9回",
+  "url": "https://note.com/toki_skyxros/n/n92a79fd88913",
+  "img": "https://assets.st-note.com/production/uploads/images/343395631/rectangle_large_type_2_e3cf1775bc7cb5bf98f4f05de9b25c41.jpeg?width=800"
+ },
  {
   "date": "2026.11.14",
   "title": "土偶は、縄文時代のアイドルだったのかもしれない",
@@ -29,11 +35,5 @@ window.NOTES = [
   "title": "ネットに顔を晒して生きているのに、情報漏洩が怖い。",
   "url": "https://note.com/toki_skyxros/n/n3fd36eac185e",
   "img": "https://assets.st-note.com/production/uploads/images/323999104/rectangle_large_type_2_c973dfb397f6cefe8fb4226688325bf7.jpeg?width=800"
- },
- {
-  "date": "2026.10.06",
-  "title": "ファウストは悪魔と契約した。僕は24歳にして、膀胱とにゃむにゃむと戦っています。",
-  "url": "https://note.com/toki_skyxros/n/n776cd758cc72",
-  "img": "https://assets.st-note.com/production/uploads/images/321297983/rectangle_large_type_2_64d799eb9ccc375dbc56d3e2d3315595.jpeg?width=800"
  }
 ];
