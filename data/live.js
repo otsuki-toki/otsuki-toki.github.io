@@ -1,11 +1,5 @@
-window.LIVE_UPDATED = "2026-12-04 21:37";
+window.LIVE_UPDATED = "2026-12-05 09:32";
 window.LIVE = [
-  {
-    "date": "2026.12.04",
-    "dow": "FRI",
-    "title": "[ ] しゃけ生誕祭 OTONARI Vol.17",
-    "place": ""
-  },
   {
     "date": "2026.12.07",
     "dow": "MON",
