@@ -1,11 +1,5 @@
-window.LIVE_UPDATED = "2026-12-07 14:51";
+window.LIVE_UPDATED = "2026-12-08 03:15";
 window.LIVE = [
-  {
-    "date": "2026.12.07",
-    "dow": "MON",
-    "title": "Challenge Fes",
-    "place": ""
-  },
   {
     "date": "2026.12.08",
     "dow": "TUE",
@@ -21,7 +15,7 @@ window.LIVE = [
   {
     "date": "2026.12.13",
     "dow": "SUN",
-    "title": "[ ]ライブ予定",
+    "title": "[ ] 【Papillon vol.114】",
     "place": ""
   },
   {
