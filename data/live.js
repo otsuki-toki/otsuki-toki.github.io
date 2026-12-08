@@ -1,11 +1,5 @@
-window.LIVE_UPDATED = "2026-12-08 18:32";
+window.LIVE_UPDATED = "2026-12-09 07:58";
 window.LIVE = [
-  {
-    "date": "2026.12.08",
-    "dow": "TUE",
-    "title": "MMIX！Vol.3",
-    "place": ""
-  },
   {
     "date": "2026.12.10",
     "dow": "THU",
