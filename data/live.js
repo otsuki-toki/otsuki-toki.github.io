@@ -1,11 +1,5 @@
-window.LIVE_UPDATED = "2026-12-13 12:46";
+window.LIVE_UPDATED = "2026-12-14 05:48";
 window.LIVE = [
-  {
-    "date": "2026.12.13",
-    "dow": "SUN",
-    "title": "[ ] 【Papillon vol.114】",
-    "place": ""
-  },
   {
     "date": "2026.12.16",
     "dow": "WED",
