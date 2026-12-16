@@ -1,11 +1,5 @@
-window.LIVE_UPDATED = "2026-12-16 17:19";
+window.LIVE_UPDATED = "2026-12-17 05:42";
 window.LIVE = [
-  {
-    "date": "2026.12.16",
-    "dow": "WED",
-    "title": "[ ] せばすちゃん！vol.49",
-    "place": ""
-  },
   {
     "date": "2026.12.18",
     "dow": "FRI",
