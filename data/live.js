@@ -1,9 +1,9 @@
-window.LIVE_UPDATED = "2026-12-17 13:23";
+window.LIVE_UPDATED = "2026-12-17 21:15";
 window.LIVE = [
   {
     "date": "2026.12.18",
     "dow": "FRI",
-    "title": "[ ]ライブ予定",
+    "title": "[ ] STATiC",
     "place": ""
   },
   {
